@@ -1,0 +1,49 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# Build output
+dist/
+dist-ssr/
+*.local
+
+# Vite / cache
+.vite/
+*.tsbuildinfo
+
+# Vercel
+.vercel/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Protect against accidentally committing personal Google Maps exports
+*Timeline*.json
+Records.json
+semanticSegments*.json
+
+# Allow the pre-masked privacy-safe public Demo file
+!public/assets/demo_timeline.json
+
+# Keep internal AI notes and private launch docs local (not in public repo)
+agent_docs/
+docs/MAKETING.md

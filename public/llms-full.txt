@@ -1,0 +1,50 @@
+# AtlasTrace — Complete Technical & User Reference
+
+> AtlasTrace (https://atlastrace.codewithshamil.com/) is a free, privacy-first, zero-backend web application that turns exported Google Maps Timeline JSON files into high-resolution 3D satellite travel animation videos (MP4) directly in the browser.
+
+## 1. Who It Is For
+- Travelers creating **2026 Google Maps Travel Wrapped / Travel Recap** videos for Instagram Reels, TikTok, and YouTube Shorts (9:16 vertical 1080×1920).
+- Privacy-conscious users who want to visualize their location history **without uploading private GPS files to third-party cloud servers**.
+- Creators in India and worldwide seeking crisp satellite terrain, accurate regional/city labels, live kilometre counters, and zero watermarks at $0 cost.
+
+## 2. How to Turn Google Maps Timeline JSON into an MP4 Video
+1. **Export Timeline data from your phone:**
+   - **Android:** Settings → Location → Location services → Timeline → Export Timeline data (`Timeline.json`).
+   - **iPhone / iOS:** Google Maps → Profile picture → Your Timeline → Menu (⋯) → Location & privacy settings → Export Timeline data.
+   - **Legacy Google Takeout:** `Records.json` or monthly `YYYY_MONTH.json` Semantic Location History files are also supported.
+2. **Open https://atlastrace.codewithshamil.com/ and drop your JSON file** (or click **Demo** to preview a pre-masked 2026 Kerala sample).
+3. **Customize** in three Studio tabs:
+   - **Simple:** Title, live date or custom subtitle, duration (`8–120s`), aspect ratio (`9:16`, `16:9`, `4:5`, `1:1`), date range filter, map style (`Satellite 3D`, `Pure Satellite`, `Dark Noir`, `Editorial Light`), route colour themes, and **Hide Home & Work** radius (`0.5–12 km`).
+   - **Advanced:** Camera zoom & smoothing, final zoom-out reveal & hold, route widths/glow/bloom, curve style (`Smooth GPS`, `Straight`, `Flight Arc`), corridor braiding, pulsing dot styling, hillshade/ocean/vignette grading, fonts, label density, custom hex palette, resolution (`720p`/`1080p`), FPS (`24/30/60`), bitrate quality.
+   - **Timeline Editor:** Add, rename, recolor, reorder, hide, or delete trip legs; click the map to place pins, trip stops, or custom privacy mask zones; customize finale mode summary pill; save & reload editable project JSON.
+4. **Click Export MP4:** AtlasTrace prefetches all required HD satellite tiles along the camera path first (eliminating blurry pop-in), then encodes every frame deterministically via **WebCodecs H.264 + `mp4-muxer`** into a universally playable `.mp4` download (automatic `MediaRecorder` WebM fallback on older browsers).
+
+## 3. Supported Data Formats
+- Modern on-device Google Maps `Timeline.json` (`semanticSegments`, `timelinePath`, `activity`, `visit`, `rawSignals`, `userLocationProfile`).
+- Legacy Google Takeout `Semantic Location History` (`timelineObjects`, `activitySegment`, `placeVisit`).
+- Legacy Google Takeout `Records.json` (`locations` array with `latitudeE7` / `longitudeE7`).
+- `geo:lat,lng` URI strings and `"lat°, lng°"` coordinate strings.
+- AtlasTrace saved project JSON (`version: 1`) for non-destructive re-editing.
+
+## 4. Privacy & Security Architecture
+- Zero backend server, zero database, zero sign-up, zero file upload.
+- Automatic detection of `HOME`, `INFERRED_HOME`, `WORK`, and `INFERRED_WORK` clusters.
+- Points inside the user-configured privacy radius (default `3.0 km`) are snapped cleanly to offset public-area anchors, keeping the glowing dot continuous while hiding exact addresses.
+- Offline place labeling matches coordinates against bundled local datasets (`india_places.json` and `world_cities.json`) so coordinates never leave the browser.
+- Optional manual Nominatim reverse-geocoding sends **only** rounded `0.1°` (~11 km) cells and excludes Home/Work zones.
+
+## 5. Technical Specifications & Pricing
+- **Price:** $0 (completely free, no watermark, no account required).
+- **Video Output:** MP4 H.264 (`avc1`, `fastStart`), 720p or 1080p, 24/30/60 fps, `9:16` / `16:9` / `4:5` / `1:1`, silent video track (ideal for adding trending Reels/TikTok audio in-app).
+- **Map Imagery:** Free Esri World Imagery + Esri World Hillshade (CORS-enabled), CARTO Dark Matter, CARTO Voyager.
+- **Bundled Offline Atlas (< 1 MB):** 2,885 Indian cities/towns/hill stations, 36 Indian states/UTs, 589 Indian districts, Kerala detailed districts, 1,600 major global cities, and world country borders.
+
+## 6. Frequently Asked Questions
+- **Is AtlasTrace free and watermark-free?** Yes. AtlasTrace is 100% free with no watermarks, no subscriptions, and no account required.
+- **Does AtlasTrace upload my Google Maps Timeline to a server?** No. Parsing, privacy masking, rendering, and MP4 encoding all run locally inside your web browser.
+- **How do I hide my home and work addresses in the travel video?** AtlasTrace automatically detects Home and Work tags in your Google Maps Timeline and masks routes inside an adjustable privacy radius (default `3.0 km`), keeping the animation smooth with zero cuts.
+- **Does it work for India and international trips?** Yes. It bundles offline place names and borders for all of India (all 28 states, 8 UTs, 2,885 cities/towns, 589 districts) plus 1,600 global cities and world country borders, and auto-adapts camera zoom from single-city trips up to cross-country flights.
+- **Why is the exported video silent?** Most viral Instagram Reels, TikTok, and YouTube Shorts travel videos pair visual map animations with trending in-app music. Silent MP4 output lets you add any trending sound directly when posting.
+- **What browsers support direct MP4 export?** Chrome, Edge, Safari 16.4+, Arc, Brave, and Opera use fast WebCodecs H.264 MP4 export. Browsers without WebCodecs H.264 automatically fall back to WebM recording.
+- **Can I edit my timeline or add missing trips?** Yes. Open the Timeline tab to rename trips, change colours/modes/distances, toggle milestone pills, add custom labels, pick stops directly on the map, or save your project JSON for later.
+- **Does it work with older Google Takeout files?** Yes — both modern on-device `Timeline.json` exports and legacy Takeout `Records.json` / monthly `Semantic Location History` files work automatically.

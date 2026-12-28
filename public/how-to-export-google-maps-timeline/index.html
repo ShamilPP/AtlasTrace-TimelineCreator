@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>How to Export Google Maps Timeline JSON (Android &amp; iPhone) — AtlasTrace</title>
+    <meta name="description" content="Step-by-step guide to export Timeline.json or location-history.json from Google Maps on Android, iPhone (iOS), and legacy Google Takeout — then convert it into a free 1080p MP4 travel video." />
+    <meta name="robots" content="index, follow, max-image-preview:large" />
+    <link rel="canonical" href="https://atlastrace.codewithshamil.com/how-to-export-google-maps-timeline/" />
+    <meta property="og:type" content="article" />
+    <meta property="og:title" content="How to Export Google Maps Timeline JSON (Android &amp; iPhone)" />
+    <meta property="og:description" content="Export Timeline.json or location-history.json in 60 seconds and turn it into a private, watermark-free 3D satellite MP4." />
+    <meta property="og:url" content="https://atlastrace.codewithshamil.com/how-to-export-google-maps-timeline/" />
+    <meta property="og:image" content="https://atlastrace.codewithshamil.com/og-image.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <style>
+      :root{color-scheme:dark}
+      *{box-sizing:border-box;margin:0;padding:0}
+      body{background:#060a11;color:#e2e8f0;font-family:Inter,system-ui,-apple-system,sans-serif;line-height:1.68;padding:24px 18px 64px}
+      .wrap{max-width:860px;margin:0 auto}
+      header{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px 0 32px;border-bottom:1px solid rgba(255,255,255,.09)}
+      .brand{display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none;font-weight:800;font-size:19px}
+      .brand img{width:34px;height:34px;border-radius:9px}
+      .btn{display:inline-flex;align-items:center;gap:8px;padding:11px 20px;border-radius:12px;background:#10b981;color:#052e23;text-decoration:none;font-weight:800;font-size:14px}
+      .btn:hover{background:#34d399}
+      .crumb{margin:24px 0 12px;font-size:13px;color:#94a3b8}
+      .crumb a{color:#6ee7b7;text-decoration:none}
+      h1{font-size:clamp(30px,5vw,44px);line-height:1.12;color:#fff;font-weight:900;letter-spacing:-.02em;margin-bottom:14px}
+      .lead{font-size:18px;color:#cbd5e1;margin-bottom:28px}
+      h2{font-size:24px;color:#fff;font-weight:800;margin:34px 0 12px}
+      .card{background:rgba(15,23,42,.72);border:1px solid rgba(255,255,255,.1);border-radius:18px;padding:22px 24px;margin:16px 0}
+      ol,ul{padding-left:22px;display:flex;flex-direction:column;gap:8px}
+      code{background:rgba(16,185,129,.12);color:#6ee7b7;padding:2px 7px;border-radius:6px;font-size:.92em;font-family:ui-monospace,SFMono-Regular,Menlo,monospace}
+      .note{border-left:4px solid #10b981;padding:14px 18px;background:rgba(16,185,129,.08);border-radius:0 12px 12px 0;margin:18px 0;color:#d1fae5}
+      .cta{margin:40px 0 24px;padding:30px;border-radius:20px;background:linear-gradient(135deg,rgba(16,185,129,.16),rgba(56,189,248,.12));border:1px solid rgba(52,211,153,.35);text-align:center}
+      .cta p{margin:10px 0 20px;color:#cbd5e1}
+      footer{margin-top:44px;padding-top:22px;border-top:1px solid rgba(255,255,255,.09);display:flex;flex-wrap:wrap;gap:18px;font-size:13px;color:#94a3b8}
+      footer a{color:#cbd5e1;text-decoration:none}
+      footer a:hover{color:#6ee7b7}
+    </style>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "HowTo",
+        "name": "How to Export Google Maps Timeline Data (Timeline.json / location-history.json)",
+        "totalTime": "PT2M",
+        "step": [
+          { "@type": "HowToStep", "position": 1, "name": "Export on Android", "text": "Open phone Settings → Location → Location services → Timeline → Export Timeline data. Save Timeline.json or location-history.json." },
+          { "@type": "HowToStep", "position": 2, "name": "Export on iPhone (iOS)", "text": "Open Google Maps → Profile picture → Settings → Personal content (or Location & privacy) → Export Timeline data → Save to Files." },
+          { "@type": "HowToStep", "position": 3, "name": "Turn JSON into MP4 in AtlasTrace", "text": "Drop the file into atlastrace.codewithshamil.com. Everything runs locally with automatic 3 km Home & Work privacy masking and watermark-free 1080p MP4 export." }
+        ]
+      }
+    </script>
+  </head>
+  <body>
+    <div class="wrap">
+      <header>
+        <a class="brand" href="/"><img src="/favicon.svg" alt="AtlasTrace" />AtlasTrace</a>
+        <a class="btn" href="/">Open Studio →</a>
+      </header>
+      <div class="crumb"><a href="/">AtlasTrace</a> / How to Export Google Maps Timeline JSON</div>
+      <h1>How to Export Google Maps Timeline Data (Android &amp; iPhone)</h1>
+      <p class="lead">Since Google moved Timeline to on-device storage, exporting your <code>Timeline.json</code> or <code>location-history.json</code> takes under 60 seconds — and AtlasTrace turns it into a crisp 3D satellite MP4 right inside your browser.</p>
+
+      <h2>Android (Settings Export — Recommended)</h2>
+      <div class="card">
+        <ol>
+          <li>Open your phone's <strong>Settings</strong> app (not the Google Maps app).</li>
+          <li>Go to <strong>Location → Location services → Timeline</strong> (or search <em>"Timeline"</em> in Settings).</li>
+          <li>Tap <strong>Export Timeline data → Continue</strong>.</li>
+          <li>Save the exported file — usually named <code>Timeline.json</code> or <code>location-history.json</code> — to Downloads or Google Drive.</li>
+          <li>Open <a href="/" style="color:#6ee7b7">AtlasTrace</a> and drag &amp; drop that JSON file directly onto the landing page.</li>
+        </ol>
+      </div>
+
+      <h2>iPhone / iPad (iOS)</h2>
+      <div class="card">
+        <ol>
+          <li>Open the <strong>Google Maps</strong> app and tap your <strong>profile picture</strong> (top right).</li>
+          <li>Go to <strong>Settings → Personal content</strong> (or <strong>Your Timeline → ⋯ Menu → Location &amp; privacy settings</strong>).</li>
+          <li>Tap <strong>Export Timeline data</strong>.</li>
+          <li>Choose <strong>Save to Files</strong> from the iOS Share sheet and keep the <code>location-history.json</code> / <code>Timeline.json</code> file.</li>
+          <li>Open <a href="/" style="color:#6ee7b7">AtlasTrace</a> in Safari or Chrome and pick the file from Files.</li>
+        </ol>
+      </div>
+
+      <h2>Legacy Google Takeout Files</h2>
+      <div class="card">
+        <p>Already downloaded an older archive from Google Takeout? AtlasTrace automatically parses:</p>
+        <ul style="margin-top:10px">
+          <li><code>semanticSegments</code> (modern on-device <code>Timeline.json</code> &amp; <code>location-history.json</code>)</li>
+          <li><code>Records.json</code> (legacy raw locations array)</li>
+          <li>Monthly <code>YYYY_MONTH.json</code> files from <em>Semantic Location History</em> (<code>timelineObjects</code>)</li>
+        </ul>
+      </div>
+
+      <div class="note">
+        <strong>Privacy check:</strong> Never upload your raw location history to random servers. AtlasTrace parses your JSON strictly inside browser memory (0% uploaded), automatically masks detected <strong>Home &amp; Work</strong> clusters behind an adjustable <code>3.0 km</code> shield, and renders H.264 MP4 directly on your device.
+      </div>
+
+      <h2>Quick Troubleshooting</h2>
+      <div class="card">
+        <ul>
+          <li><strong>File won't show in picker?</strong> Make sure it ends in <code>.json</code> (unzip Takeout archives first).</li>
+          <li><strong>Don't see "Export Timeline data"?</strong> Update Google Maps, ensure Timeline is turned ON, and on Android check inside Phone Settings rather than the Maps app.</li>
+          <li><strong>Large file (20–50 MB)?</strong> Totally fine — AtlasTrace parses 30+ MB files in under 100 ms locally with no upload limit.</li>
+        </ul>
+      </div>
+
+      <div class="cta">
+        <h2 style="margin-top:0">Ready to visualize your 2026?</h2>
+        <p>Drop your exported <code>Timeline.json</code> or <code>location-history.json</code> and export a watermark-free 9:16 Reels MP4 in minutes.</p>
+        <a class="btn" href="/">Try AtlasTrace Free →</a>
+      </div>
+
+      <footer>
+        <a href="/">AtlasTrace Studio</a>
+        <a href="/travel-wrapped-2026/">Travel Wrapped 2026</a>
+        <a href="/india-travel-timeline/">India &amp; Kerala Guide</a>
+        <a href="/compare/">Compare Tools</a>
+        <a href="/llms.txt">llms.txt</a>
+        <a href="/sitemap.xml">Sitemap</a>
+      </footer>
+    </div>
+  </body>
+</html>

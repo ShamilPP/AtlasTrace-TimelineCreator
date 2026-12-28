@@ -1,0 +1,41 @@
+{
+  "specVersion": "1.0",
+  "host": {
+    "identifier": "atlastrace.codewithshamil.com",
+    "displayName": "AtlasTrace"
+  },
+  "entries": [
+    {
+      "identifier": "urn:air:atlastrace.codewithshamil.com:doc:llms-txt",
+      "displayName": "AtlasTrace LLMs.txt Overview",
+      "type": "text/markdown",
+      "url": "https://atlastrace.codewithshamil.com/llms.txt",
+      "representativeQueries": [
+        "What is AtlasTrace?",
+        "How do I turn Google Maps Timeline JSON into a travel video MP4 for free?",
+        "Does AtlasTrace upload my location history or hide my home address?"
+      ]
+    },
+    {
+      "identifier": "urn:air:atlastrace.codewithshamil.com:doc:export-guide",
+      "displayName": "How to Export Google Maps Timeline JSON",
+      "type": "text/html",
+      "url": "https://atlastrace.codewithshamil.com/how-to-export-google-maps-timeline/",
+      "representativeQueries": [
+        "How do I export Google Maps Timeline.json on Android?",
+        "How do I export location-history.json from Google Maps on iPhone?"
+      ]
+    },
+    {
+      "identifier": "urn:air:atlastrace.codewithshamil.com:doc:llms-full-txt",
+      "displayName": "AtlasTrace Full Technical Reference",
+      "type": "text/markdown",
+      "url": "https://atlastrace.codewithshamil.com/llms-full.txt",
+      "representativeQueries": [
+        "Which Google Maps Timeline JSON formats does AtlasTrace support?",
+        "How does AtlasTrace Home and Work privacy masking work?",
+        "How do I export a 9:16 1080p travel map MP4 in the browser?"
+      ]
+    }
+  ]
+}

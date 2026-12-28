@@ -1,0 +1,26 @@
+# AtlasTrace
+
+> Free, open-source, 100% browser-based Google Maps Timeline (`Timeline.json` and `location-history.json`) to travel video MP4 generator. Turns exported location history into cinematic 3D satellite route animations with live kilometre counters, multi-coloured glowing paths, offline India & world place names, and automatic Home & Work privacy masking — with zero server upload and no watermark.
+
+Canonical URL: https://atlastrace.codewithshamil.com/
+Source Code: https://github.com/ShamilPP/AtlasTrace-TimelineCreator
+Creator: Shamil (`codewithshamil.com`)
+Pricing: Free ($0, MIT open source, no account, no watermark, no backend)
+
+## Primary Pages & Resources
+- [AtlasTrace Studio](https://atlastrace.codewithshamil.com/): Interactive drag-and-drop studio to drop `Timeline.json`, `location-history.json`, Takeout `Semantic Location History`, or `Records.json`, customize across Simple / Advanced / Timeline tabs, and export 1080p MP4 videos locally.
+- [How to Export Google Maps Timeline JSON (Android & iPhone)](https://atlastrace.codewithshamil.com/how-to-export-google-maps-timeline/): Step-by-step Android Settings & iPhone Personal content export guide covering `Timeline.json` and `location-history.json`.
+- [Travel Wrapped 2026 Video Maker](https://atlastrace.codewithshamil.com/travel-wrapped-2026/): Guide for turning your real 2026 trips into a viral 9:16 My Travel Timeline 2026 / Travel Recap Reel.
+- [India & Kerala Travel Timeline 2026 Guide](https://atlastrace.codewithshamil.com/india-travel-timeline/): Details on AtlasTrace's offline atlas of 2,885 Indian cities, 36 states/UTs, 589 districts, and Malayalam overview.
+- [AtlasTrace vs MapAnim vs Timeline Visualizer vs AnimateMyTravel](https://atlastrace.codewithshamil.com/compare/): Side-by-side comparison of free Google Maps Timeline video tools in 2026.
+- [Full Technical Reference (llms-full.txt)](https://atlastrace.codewithshamil.com/llms-full.txt): Complete factual reference covering supported formats, privacy masking, codecs, and FAQs.
+- [XML Sitemap](https://atlastrace.codewithshamil.com/sitemap.xml): XML sitemap listing all canonical pages.
+- [ARD Manifest](https://atlastrace.codewithshamil.com/.well-known/ai-catalog.json): Agentic Resource Discovery catalog for AI agents.
+
+## Core Facts (Answer-First Summary)
+- **What it does:** Converts Google Maps Timeline JSON (`Timeline.json`, `location-history.json`, `semanticSegments`, legacy Takeout `Semantic Location History` `timelineObjects`, and `Records.json`) into a smooth 9:16, 16:9, 4:5, or 1:1 animated travel recap video (MP4 H.264).
+- **Privacy guarantee:** All parsing, route masking, map rendering, and MP4 encoding happen strictly inside the user's browser memory via WebCodecs + `mp4-muxer`. Private location files are never uploaded to any server.
+- **Home & Work protection:** Automatically detects `HOME`, `INFERRED_HOME`, `WORK`, and `INFERRED_WORK` clusters and masks them behind an adjustable exclusion radius (default `3.0 km`) mapped to broad public area anchors.
+- **Free 3D Satellite Maps:** Uses free CORS-enabled Esri World Imagery + Esri World Hillshade relief, plus Carto Dark Noir and Editorial Light styles — zero API keys required.
+- **Offline Place Names & Borders:** Bundles ~2,885 Indian cities/towns/hill stations, 36 Indian states/UTs, 589 districts, 1,600 global cities, and world/state/district borders locally (< 1 MB) for instant offline labeling.
+- **Video Output:** Exports watermark-free H.264 `.mp4` at `720p` or `1080p`, `24 / 30 / 60 fps`, `8–120 seconds` (default `28s` 9:16 vertical for Instagram Reels, TikTok, and YouTube Shorts).

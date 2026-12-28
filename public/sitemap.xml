@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://atlastrace.codewithshamil.com/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://atlastrace.codewithshamil.com/og-image.jpg</image:loc>
+      <image:title>AtlasTrace — Free Google Maps Timeline to Travel Video MP4</image:title>
+      <image:caption>3D satellite travel animation generated from Google Maps Timeline.json and location-history.json with live kilometre counter and automatic Home and Work privacy masking.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://atlastrace.codewithshamil.com/how-to-export-google-maps-timeline/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://atlastrace.codewithshamil.com/travel-wrapped-2026/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://atlastrace.codewithshamil.com/india-travel-timeline/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://atlastrace.codewithshamil.com/compare/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+</urlset>
